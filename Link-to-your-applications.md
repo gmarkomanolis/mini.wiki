@@ -1,0 +1,1 @@
+Instructions to link your application with Mini library
